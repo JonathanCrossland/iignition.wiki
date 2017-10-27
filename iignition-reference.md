@@ -1,5 +1,3 @@
-# iignition Reference
-
 ## iignition base functions
 ### ```$i.ready = function(options,callback)```
 When the page is ready and $i is ready to be used.
