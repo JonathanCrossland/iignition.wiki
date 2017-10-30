@@ -40,7 +40,7 @@ When the #! url changes in the URL, the viewChanged event fires
 
 ### ```$i.cache.clear = function(key)```
 Clears localstorage of all cache inserted with iignition. Other localStorage will be unaffected.
-- key [optional]
+- ```key``` [optional]
     - The key to clear. If not supplied, all keys will be removed 
 
 ### ```$i.cache.Data = function(key,data)```
